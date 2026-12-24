@@ -1,0 +1,1826 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VATSAYAN  AYURVEDA</title>
+
+    <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1825154385406836');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1825154385406836&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+    <!-- Age Verification Gate -->
+    <script>
+        if (sessionStorage.getItem('apar_age_verified') !== 'true') {
+            window.location.replace('age-verification.html');
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600;1,700&family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f0f0f0;
+            color: #111111;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Main mobile-first wrapper */
+        .page-container {
+            width: 100%;
+            max-width: 480px;
+            background-color: #ffffff;
+            min-height: 100vh;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            padding-bottom: 160px;
+            /* Space for sticky footer bar */
+        }
+
+        /* Top Header Container */
+        .top-header {
+            background-color: #E98F00;
+            width: 100%;
+            padding: 14px 16px;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        /* Left Side: Logo */
+        .header-left {
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+        }
+
+        .header-logo {
+            height: 48px;
+            width: auto;
+            max-width: 130px;
+            object-fit: contain;
+            display: block;
+        }
+
+        /* Right Side: Text */
+        .header-right {
+            flex-grow: 1;
+            text-align: right;
+        }
+
+        .header-title {
+            color: #ffffff;
+            font-family: 'Roboto', sans-serif;
+            font-size: 13.5px;
+            font-weight: 800;
+            line-height: 1.25;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            padding: 30px 18px 25px 18px;
+            text-align: center;
+            background-color: #ffffff;
+        }
+
+        .hero-green-title {
+            color: #1b884c;
+            font-family: 'Poppins', sans-serif;
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 16px;
+            line-height: 1.3;
+        }
+
+        .hero-desc {
+            color: #000000;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.5;
+            margin: 0 auto;
+        }
+
+        /* Banner Image Section */
+        .banner-section {
+            width: 100%;
+            padding: 0 12px 15px 12px;
+            background-color: #ffffff;
+        }
+
+        .main-banner-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 4px;
+        }
+
+        /* ================= Modern Offer Card (Exact Image Match) ================= */
+        .offer-section {
+            padding: 20px 14px 28px 14px;
+            background-color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .offer-card {
+            width: 100%;
+            background: #ffffff;
+            border: 2px solid #e68a00;
+            border-radius: 24px;
+            padding: 24px 18px 20px 18px;
+            box-shadow: 0 10px 30px rgba(230, 138, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.04);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+
+        /* Top Red Header Pill: सीमित समय का ऑफर (SPECIAL DEAL) */
+        .special-deal-pill {
+            background: linear-gradient(180deg, #d92222 0%, #b91c1c 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            padding: 8px 22px;
+            border-radius: 50px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            box-shadow: 0 4px 14px rgba(185, 28, 28, 0.35);
+            margin-bottom: 14px;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+        }
+
+        /* 3 Chips: SIZE, STAMINA, TIMING */
+        .benefit-chips {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            flex-wrap: wrap;
+            width: 100%;
+            margin-bottom: 15px;
+        }
+
+        .benefit-chip {
+            background: #fffdf0;
+            border: 1.5px solid #fcd34d;
+            color: #78350f;
+            font-size: 13px;
+            font-weight: 800;
+            padding: 6px 15px;
+            border-radius: 50px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+            letter-spacing: 0.3px;
+        }
+
+        /* Middle Dashed Box: 50% OFF Badge on Left, Pricing on Right */
+        .dashed-price-box {
+            width: 100%;
+            background: #fffdf5;
+            border: 1.5px dashed #f59e0b;
+            border-radius: 16px;
+            padding: 14px 14px;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            gap: 12px;
+        }
+
+        .price-badge-left {
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .price-badge-left img {
+            width: 90px;
+            height: auto;
+            max-width: 95px;
+            display: block;
+            filter: drop-shadow(0 4px 10px rgba(239, 68, 68, 0.25));
+        }
+
+        .price-info-right {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            text-align: left;
+            gap: 3px;
+        }
+
+        .mrp-line {
+            font-size: 14px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .mrp-line del {
+            color: #ef4444;
+            font-weight: 800;
+            margin-left: 2px;
+            text-decoration: line-through;
+        }
+
+        .deal-line {
+            font-size: 15px;
+            font-weight: 800;
+            color: #1e293b;
+            display: flex;
+            align-items: baseline;
+            gap: 4px;
+            line-height: 1.2;
+        }
+
+        .deal-amount {
+            color: #047857;
+            font-size: 28px;
+            font-weight: 900;
+            letter-spacing: -0.5px;
+        }
+
+        .save-tag-pill {
+            background: #dcfce7;
+            border: 1px solid #86efac;
+            color: #15803d;
+            font-size: 12px;
+            font-weight: 800;
+            padding: 3px 10px;
+            border-radius: 6px;
+            display: inline-block;
+            margin-top: 2px;
+        }
+
+        /* Dual Shipping & Payment Cards Row */
+        .dual-trust-cards {
+            display: flex;
+            gap: 10px;
+            width: 100%;
+            margin-bottom: 16px;
+        }
+
+        .trust-mini-card {
+            flex: 1;
+            background: #f8fafc;
+            border: 1.2px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 10px 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-align: left;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+        }
+
+        .trust-mini-icon {
+            font-size: 22px;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+
+        .trust-mini-content {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.25;
+        }
+
+        .trust-mini-title {
+            font-size: 13.5px;
+            font-weight: 800;
+            color: #0f172a;
+            margin: 0;
+        }
+
+        .trust-mini-sub {
+            font-size: 11px;
+            font-weight: 600;
+            color: #2563eb;
+            margin: 0;
+        }
+
+        /* Order CTA Button */
+        .order-now-btn {
+            width: 100%;
+            max-width: 100%;
+            padding: 15px 20px;
+            border-radius: 50px;
+            background: linear-gradient(180deg, #d97706 0%, #b45309 100%);
+            color: #ffffff;
+            font-size: 18.5px;
+            font-weight: 900;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            box-shadow: 0 8px 24px rgba(180, 83, 9, 0.45);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            position: relative;
+            overflow: hidden;
+            border: none;
+            cursor: pointer;
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .order-now-btn::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transform: skewX(-20deg);
+            animation: btnShimmer 3.2s infinite;
+        }
+
+        @keyframes btnShimmer {
+            0% {
+                left: -100%;
+            }
+
+            28% {
+                left: 140%;
+            }
+
+            100% {
+                left: 140%;
+            }
+        }
+
+        .order-now-btn:active {
+            transform: scale(0.98);
+        }
+
+        /* Lock Footnote */
+        .order-secure-footnote {
+            font-size: 12px;
+            font-weight: 700;
+            color: #475569;
+            margin-top: 12px;
+            display: block;
+            text-align: center;
+        }
+
+        /* Highlight Title (30px #EBD1FF) */
+        .section-title-highlight {
+            font-size: 22px;
+            font-weight: 800;
+            color: green;
+            text-align: center;
+            line-height: 1.35;
+            margin: 0 auto;
+        }
+
+        /* Red Title */
+        .section-title-red {
+            font-size: 16px;
+            font-weight: 700;
+            color: #dc2626;
+            text-align: center;
+            line-height: 1.35;
+            margin: 0 auto;
+        }
+
+        /* Order Form Section & Container */
+        .order-form-box {
+            width: 100%;
+            background-color: #1a1a1a;
+            border: 2px solid #e68a00;
+            border-radius: 16px;
+            padding: 22px 16px;
+            margin-top: 25px;
+            text-align: left;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-label {
+            display: block;
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .form-label .req {
+            color: #ef4444;
+            font-weight: 800;
+        }
+
+        .form-control {
+            width: 100%;
+            background-color: #ffffff;
+            color: #111111;
+            font-family: 'Poppins', sans-serif;
+            font-size: 14px;
+            font-weight: 500;
+            padding: 12px 14px;
+            border: 1px solid #d1d5db;
+            border-radius: 4px;
+            outline: none;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .form-control:focus {
+            border-color: #e68a00;
+            box-shadow: 0 0 0 2px rgba(230, 138, 0, 0.2);
+        }
+
+        /* Phone Prefix Input Styling */
+        .phone-prefix-group {
+            display: flex;
+            align-items: stretch;
+            width: 100%;
+            background-color: #ffffff;
+            border: 1px solid #d1d5db;
+            border-radius: 4px;
+            overflow: hidden;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .phone-prefix-group:focus-within {
+            border-color: #e68a00;
+            box-shadow: 0 0 0 2px rgba(230, 138, 0, 0.2);
+        }
+
+        .phone-prefix-group.has-error {
+            border-color: #dc2626 !important;
+            box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.2) !important;
+        }
+
+        .phone-prefix-group.has-error:focus-within {
+            border-color: #dc2626 !important;
+            box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.25) !important;
+        }
+
+        .phone-prefix-badge {
+            background-color: #f3f4f6;
+            color: #111827;
+            font-size: 14.5px;
+            font-weight: 700;
+            padding: 12px 14px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            border-right: 1px solid #d1d5db;
+            user-select: none;
+            flex-shrink: 0;
+        }
+
+        .phone-prefix-group .phone-input-field {
+            border: none !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+            flex: 1;
+            padding: 12px 14px;
+            outline: none;
+            width: 100%;
+        }
+
+        .phone-prefix-group .phone-input-field:focus {
+            box-shadow: none !important;
+            border: none !important;
+        }
+
+        .phone-prefix-group .phone-input-field.has-error {
+            border-color: #dc2626 !important;
+        }
+
+        /* Red Warning Box for 24h Duplicate Mobile Lock */
+        .phone-duplicate-warning {
+            display: none;
+            margin-top: 8px;
+            padding: 10px 14px;
+            background-color: #fef2f2;
+            border: 1.5px solid #dc2626;
+            border-radius: 6px;
+            color: #dc2626;
+            font-size: 13.5px;
+            font-weight: 600;
+            line-height: 1.45;
+            text-align: left;
+            box-shadow: 0 2px 6px rgba(220, 38, 38, 0.08);
+            animation: fadeInWarn 0.2s ease-in-out;
+        }
+
+        @keyframes fadeInWarn {
+            from {
+                opacity: 0;
+                transform: translateY(-4px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .form-control::placeholder {
+            color: #9ca3af;
+            font-size: 13.5px;
+        }
+
+        .form-submit-btn {
+            width: 100%;
+            background-color: #e68a00;
+            color: #ffffff;
+            font-family: 'Poppins', sans-serif;
+            font-size: 18px;
+            font-weight: 800;
+            padding: 14px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 8px;
+            transition: background-color 0.15s, transform 0.15s;
+            box-shadow: 0 4px 10px rgba(230, 138, 0, 0.3);
+        }
+
+        .form-submit-btn:hover {
+            background-color: #d67a00;
+        }
+
+        .form-submit-btn:active {
+            transform: scale(0.99);
+        }
+
+
+        /* Review Section Styling */
+        .reviews-container {
+            padding: 10px 14px 30px 14px;
+            background-color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .review-card-box {
+            border: 2px solid #E98F00;
+            border-radius: 8px;
+            padding: 20px 16px;
+            background-color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 12px;
+            box-shadow: 0 4px 12px rgba(233, 143, 0, 0.08);
+            box-sizing: border-box;
+        }
+
+        .review-img-frame {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3.5px double #E98F00;
+            padding: 4px;
+            background: #ffffff;
+            box-sizing: border-box;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+        }
+
+        .review-img-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            display: block;
+        }
+
+        .review-content {
+            width: 100%;
+            text-align: center;
+        }
+
+        .review-user-name {
+            color: #E98F00;
+            font-size: 17px;
+            font-weight: 800;
+            margin-bottom: 8px;
+            line-height: 1.3;
+        }
+
+        .review-user-text {
+            color: #222222;
+            font-size: 14.5px;
+            font-weight: 500;
+            line-height: 1.55;
+            margin: 0 auto;
+            max-width: 420px;
+        }
+
+        /* Sticky Footer Bar */
+        .sticky-footer-bar {
+            position: fixed;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100%;
+            max-width: 480px;
+            background-color: #E98F00;
+            padding: 12px 18px;
+            box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.25);
+            z-index: 1000;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .sticky-footer-left {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            text-align: left;
+            gap: 1px;
+        }
+
+        .sticky-footer-title {
+            color: #ffffff;
+            font-size: 15.5px;
+            font-weight: 900;
+            letter-spacing: -0.2px;
+            margin: 0;
+            line-height: 1.1;
+        }
+
+        .sticky-footer-timer {
+            color: #ffffff;
+            font-size: 23px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            margin: 1px 0;
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.1;
+        }
+
+        .sticky-footer-sub {
+            color: #ffffff;
+            font-size: 12.5px;
+            font-weight: 700;
+            margin: 0;
+            line-height: 1.1;
+        }
+
+        .sticky-footer-right {
+            flex-shrink: 0;
+        }
+
+        .sticky-footer-btn {
+            display: inline-block;
+            background-color: #008000;
+            color: #ffffff;
+            font-family: 'Poppins', sans-serif;
+            font-size: 17px;
+            font-weight: 800;
+            padding: 11px 26px;
+            border-radius: 40px;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
+            transition: background-color 0.15s, transform 0.15s;
+            white-space: nowrap;
+        }
+
+        .sticky-footer-btn:hover {
+            background-color: #006600;
+        }
+
+        .sticky-footer-btn:active {
+            transform: scale(0.97);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="page-container">
+        <!-- Header Section -->
+        <header class="top-header">
+            <div class="header-content">
+                <!-- Left Side (Image/Logo) -->
+                <div class="header-left">
+                    <img src="header logo.webp" alt="Logo" class="header-logo" onerror="this.alt='Brand Logo'">
+                </div>
+
+                <!-- Right Side (White Text) -->
+                <div class="header-right">
+                    <h1 class="header-title">National Health Authority<br>Government of India</h1>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <h1 class="hero-green-title">INDIA'S TOP SELLING स्वर्णिम कल्प माजूम</h1>
+            <p class="hero-desc">
+                भारत का एकमात्र सबसे भरोसेमंद दवाई। 100% आयुर्वेदिक फॉर्मूला। किसी तरह की साइड इफेक्ट्स नहीं होती।
+            </p>
+        </section>
+
+        <!-- Banner Image Section -->
+        <section class="banner-section">
+            <img src="banner.png" alt="स्वर्णिम कल्प माजूम Banner" class="main-banner-img">
+        </section>
+
+        <!-- Post-Banner Text Section -->
+        <section style="padding: 10px 18px 20px 18px; text-align: center;">
+            <p class="hero-desc">
+                आप 12 दिनों में, लिंग का आकार कम से कम 8-9 सेंटीमीटर तक बढ़ा सकते हैं और लगातार पाँच बार संभोग कर सकते
+                हैं।
+            </p>
+        </section>
+
+        <!-- Product Image Section -->
+        <section class="banner-section">
+            <img src="product 1.png" alt="स्वर्णिम कल्प माजूम Product" class="main-banner-img"
+                style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.06);">
+        </section>
+
+        <!-- 50% Offer & Pricing Section -->
+        <section class="offer-section">
+            <div class="offer-card">
+                <!-- Top Red Header Pill -->
+                <div class="special-deal-pill">
+                    🔥 सीमित समय का ऑफर (SPECIAL DEAL)
+                </div>
+
+                <!-- 3 Chips -->
+                <div class="benefit-chips">
+                    <span class="benefit-chip">⚡ SIZE</span>
+                    <span class="benefit-chip">💪 STAMINA</span>
+                    <span class="benefit-chip">⏱️ TIMING</span>
+                </div>
+
+                <!-- Middle Dashed Box -->
+                <div class="dashed-price-box">
+                    <div class="price-badge-left">
+                        <img src="offer.webp" alt="50% OFF Badge">
+                    </div>
+                    <div class="price-info-right">
+                        <div class="mrp-line">M.R.P.: <del>₹2,998/-</del></div>
+                        <div class="deal-line">डील कीमत: <span class="deal-amount">₹1,499/-</span></div>
+                        <div class="save-tag-pill">बचत: ₹1,499 (50% छूट)</div>
+                    </div>
+                </div>
+
+                <!-- Dual Trust Cards -->
+                <div class="dual-trust-cards">
+                    <div class="trust-mini-card">
+                        <span class="trust-mini-icon">🚚</span>
+                        <div class="trust-mini-content">
+                            <h5 class="trust-mini-title">मुफ़्त शिपिंग</h5>
+                            <span class="trust-mini-sub">Free Express Delivery</span>
+                        </div>
+                    </div>
+                    <div class="trust-mini-card">
+                        <span class="trust-mini-icon">💵</span>
+                        <div class="trust-mini-content">
+                            <h5 class="trust-mini-title">कैश ऑन डिलीवरी</h5>
+                            <span class="trust-mini-sub">Cash on Delivery (COD)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order Now Button -->
+                <a href="#order-form" class="order-now-btn">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z" />
+                    </svg>
+                    <span>ORDER NOW ₹1499/-</span>
+                </a>
+
+                <!-- Lock Footnote -->
+                <span class="order-secure-footnote">🔒 100% गोपनीय व सुरक्षित पार्सल | पहले कोई पेमेंट नहीं</span>
+            </div>
+        </section>
+
+        <!-- Lab / Details Image Section (5.webp) -->
+        <section class="banner-section" style="padding-top: 10px;">
+            <img src="5.webp" alt="स्वर्णिम कल्प माजूम Details" class="main-banner-img">
+        </section>
+
+        <!-- Title Section (30px #EBD1FF) -->
+        <section style="padding: 20px 18px 15px 18px; text-align: center; background-color: #ffffff;">
+            <h2 class="section-title-highlight">महिलाएं ऐसा मर्द चाहती हैं जो उनके अंग अंग में तरंग जगाएं</h2>
+        </section>
+
+        <!-- 4-Week Results Image Section -->
+        <section class="banner-section">
+            <img src="4-week.webp" alt="4 Week Results" class="main-banner-img">
+        </section>
+
+        <!-- Red Title Section -->
+        <section style="padding: 20px 18px 15px 18px; text-align: center; background-color: #ffffff;">
+            <h2 class="section-title-red">यदि कोई पुरुष अपनी स्त्री को संतुष्ट नहीं कर सकता है, तो वह अन्य पुरुषों
+                द्वारा संतुष्ट की जाएगी_ 86% महिलाएं अपने पति को धोखा देकर बेवफाई करती हैं क्योंकि वे सेक्स में असंतुष्ट
+                हैं </h2>
+        </section>
+
+        <!-- Product Image Banner Section -->
+        <section class="banner-section" style="padding-top: 15px; background-color: #ffffff;">
+            <img src="product 1.png" alt="स्वर्णिम कल्प माजूम Product" class="main-banner-img"
+                style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.06);">
+        </section>
+
+        <!-- Offer & Pricing Section with Form -->
+        <section class="offer-section" style="padding-top: 10px; background-color: #ffffff;">
+            <div class="offer-card">
+
+                <!-- Top Red Header Pill -->
+                <div class="special-deal-pill">
+                    🔥 सीमित समय का ऑफर (SPECIAL DEAL)
+                </div>
+
+                <!-- 3 Chips -->
+                <div class="benefit-chips">
+                    <span class="benefit-chip">⚡ SIZE</span>
+                    <span class="benefit-chip">💪 STAMINA</span>
+                    <span class="benefit-chip">⏱️ TIMING</span>
+                </div>
+
+                <!-- Middle Dashed Box -->
+                <div class="dashed-price-box">
+                    <div class="price-badge-left">
+                        <img src="offer.webp" alt="50% OFF Badge">
+                    </div>
+                    <div class="price-info-right">
+                        <div class="mrp-line">M.R.P.: <del>₹2,998/-</del></div>
+                        <div class="deal-line">डील कीमत: <span class="deal-amount">₹1,499/-</span></div>
+                        <div class="save-tag-pill">बचत: ₹1,499 (50% छूट)</div>
+                    </div>
+                </div>
+
+                <!-- Dual Trust Cards -->
+                <div class="dual-trust-cards">
+                    <div class="trust-mini-card">
+                        <span class="trust-mini-icon">🚚</span>
+                        <div class="trust-mini-content">
+                            <h5 class="trust-mini-title">मुफ़्त शिपिंग</h5>
+                            <span class="trust-mini-sub">Free Express Delivery</span>
+                        </div>
+                    </div>
+                    <div class="trust-mini-card">
+                        <span class="trust-mini-icon">💵</span>
+                        <div class="trust-mini-content">
+                            <h5 class="trust-mini-title">कैश ऑन डिलीवरी</h5>
+                            <span class="trust-mini-sub">Cash on Delivery (COD)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order Now Button -->
+                <a href="#order-form" class="order-now-btn">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z" />
+                    </svg>
+                    <span>ORDER NOW ₹1499/-</span>
+                </a>
+
+                <!-- Lock Footnote -->
+                <span class="order-secure-footnote">🔒 100% गोपनीय व सुरक्षित पार्सल | पहले कोई पेमेंट नहीं</span>
+            </div>
+
+            <!-- Order Form Box -->
+            <div class="order-form-box" id="order-form">
+
+                <form id="leadForm" onsubmit="handleFormSubmit(event)">
+                    <div class="form-group">
+                        <label class="form-label" for="nameInput">Full Name <span class="req">*</span></label>
+                        <input type="text" id="nameInput" name="name" class="form-control"
+                            placeholder="अपना पूरा नाम लिखे" required minlength="2" maxlength="50">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="ageInput">Your Age <span class="req">*</span></label>
+                        <input type="number" id="ageInput" name="age" class="form-control" placeholder="अपना उम्र डालें"
+                            required min="18" max="85"
+                            oninput="if(this.value.length>2) this.value=this.value.slice(0,2)">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="weightInput">Your Weight <span class="req">*</span></label>
+                        <input type="number" id="weightInput" name="weight" class="form-control"
+                            placeholder="अपना वजन डालें" required min="35" max="150"
+                            oninput="if(this.value.length>3) this.value=this.value.slice(0,3)">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="phoneInput">Phone Number <span class="req">*</span></label>
+                            <div class="phone-prefix-group" id="phonePrefixGroup">
+                                <span class="phone-prefix-badge">🇮🇳 +91</span>
+                                <input type="tel" id="phoneInput" name="phone" inputmode="numeric"
+                                    class="form-control phone-input-field"
+                                    placeholder="10 अंकों का मोबाइल नंबर दर्ज करें" required
+                                    title="कृपया वैध 10 अंकों का मोबाइल नंबर दर्ज करें (6-9 से शुरू)"
+                                oninput="handlePhoneInput(this)">
+                            </div>
+                            <div id="phoneDuplicateAlert" class="phone-duplicate-warning" role="alert">
+                                ⚠️ This Mobile Number has already submitted a request recently. Please try again later
+                                24 hrs.
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="addressInput">Street Address <span
+                                    class="req">*</span></label>
+                            <input type="text" id="addressInput" name="address" class="form-control"
+                                placeholder="अपना पूरा पता भरिये" required minlength="6" maxlength="200">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="zipInput">Zip/Postal Code <span class="req">*</span></label>
+                            <input type="text" id="zipInput" name="pincode" inputmode="numeric" pattern="[1-9][0-9]{5}"
+                                minlength="6" maxlength="6" class="form-control" placeholder="पिन कोड लिखिए" required
+                                title="कृपया वैध 6 अंकों का पिन कोड दर्ज करें"
+                                oninput="this.value = this.value.replace(/[^0-9]/g, '').slice(0,6)">
+                        </div>
+
+                        <button type="submit" class="form-submit-btn">Order Now</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- UPI / Payment Methods Section (White Background) -->
+        <section class="banner-section" style="padding: 20px 12px 10px 12px; background-color: #ffffff;">
+            <img src="upi.webp" alt="UPI & Payment Options" class="main-banner-img">
+        </section>
+
+        <!-- Trust Badges Image Section (8.webp) -->
+        <section class="banner-section" style="padding: 10px 12px 15px 12px; background-color: #ffffff;">
+            <img src="8.webp" alt="Trust Badges" class="main-banner-img">
+        </section>
+
+        <!-- Counterfeit Warning Alert Section (warning.png) -->
+        <section class="banner-section" style="padding: 10px 12px 15px 12px; background-color: #ffffff;">
+            <img src="warning.png" alt="सावधान - नकली दवाओं से सावधान" class="main-banner-img"
+                style="border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.12);">
+        </section>
+
+        <!-- Product Highlight Text Section -->
+        <section style="padding: 10px 18px 20px 18px; text-align: center; background-color: #ffffff;">
+            <p
+                style="color: #111111; font-size: 16px; font-weight: 500; line-height: 1.6; margin: 0 auto; max-width: 440px;">
+                स्वर्णिम कल्प माजूम लिंग बृद्धि के लिए एक प्रभावी और प्राकृतिक उत्पाद है. स्वर्णिम कल्प माजूम आपकी खड़ेपन की समस्या में
+                भी सहायता करेगा, क्योंकि ये आपके लिंग को बिना किसी समस्या के बड़ा और मज़बूत बनाने का नया तरीक़ा है. स्वर्णिम कल्प माजूम का उपयोग करके आपको महसूस होगा कि आपकी संवेदनशीलता बेहतर हो गयी है. बस इसे आज़माइए!
+            </p>
+        </section>
+
+        <!-- Animation / GIF Section (9.gif) -->
+        <section class="banner-section" style="padding: 10px 12px 15px 12px; background-color: #ffffff;">
+            <img src="9.gif" alt="स्वर्णिम कल्प माजूम Animation" class="main-banner-img">
+        </section>
+
+        <!-- Bold Statement Text Section -->
+        <section style="padding: 10px 18px 15px 18px; text-align: center; background-color: #ffffff;">
+            <h2
+                style="color: #000000; font-size: 20px; font-weight: 800; line-height: 1.45; margin: 0 auto; max-width: 440px;">
+                एक बड़ा लिंग ऐसी चीज होती है जिस पर हर मर्द को गर्व होना चाहिए!
+            </h2>
+        </section>
+
+        <!-- Product/Offer Image Section (10.webp) -->
+        <section class="banner-section" style="padding: 10px 12px 15px 12px; background-color: #ffffff;">
+            <img src="10.webp" alt="स्वर्णिम कल्प माजूम Highlight" class="main-banner-img">
+        </section>
+
+        <!-- Double Border Quote Box Section -->
+        <section style="padding: 5px 12px 15px 12px; background-color: #ffffff;">
+            <div style="border: 4px double #000000; padding: 16px 14px; text-align: center; background-color: #ffffff;">
+                <p style="color: #000000; font-size: 15.5px; font-weight: 700; line-height: 1.5; margin: 0;">
+                    साइज़ से फर्क तो पड़ता है – अमेरिकन वैज्ञानिकों ने शोध किया है कि छोटे लिंग वाले मर्दों को लड़कियां
+                    नहीं मिलती और वे दुखी रहते हैं। ये नतीजे डेनवर, अमेरिका में एक कॉन्फ्रेंस में प्रस्तुत किए गए थे।
+                </p>
+            </div>
+        </section>
+
+        <!-- Double Border Image Section (11.webp) -->
+        <section class="banner-section" style="padding: 5px 12px 15px 12px; background-color: #ffffff;">
+            <img src="11.webp" alt="Research Chart" class="main-banner-img" style="border: 4px double #000000;">
+        </section>
+
+        <!-- Double Border Quote Box Section (After 11.webp) -->
+        <section style="padding: 5px 12px 15px 12px; background-color: #ffffff;">
+            <div style="border: 4px double #000000; padding: 16px 14px; text-align: center; background-color: #ffffff;">
+                <p style="color: #000000; font-size: 15.5px; font-weight: 700; line-height: 1.5; margin: 0;">
+                    साइज़ से फर्क तो पड़ता है – अमेरिकन वैज्ञानिकों ने शोध किया है कि छोटे लिंग वाले मर्दों को लड़कियां
+                    नहीं मिलती और वे दुखी रहते हैं। ये नतीजे डेनवर, अमेरिका में एक कॉन्फ्रेंस में प्रस्तुत किए गए थे।
+                </p>
+            </div>
+        </section>
+
+        <!-- Double Border Image Section (12.webp) -->
+        <section class="banner-section" style="padding: 5px 12px 15px 12px; background-color: #ffffff;">
+            <img src="12.webp" alt="Research Details" class="main-banner-img" style="border: 4px double #000000;">
+        </section>
+
+        <!-- Clinical Proof Box Section -->
+        <section style="padding: 5px 12px 15px 12px; background-color: #ffffff;">
+            <div style="border: 4px double #000000; padding: 18px 14px; text-align: center; background-color: #ffffff;">
+                <h3 style="color: #000000; font-size: 17px; font-weight: 800; margin-bottom: 6px;">
+                    Patient: Halim Alam
+                </h3>
+                <p style="color: #000000; font-size: 15.5px; font-weight: 800; line-height: 1.4; margin: 0;">
+                    Clinically proven: 465% penis enlargement in 6 weeks of taking स्वर्णिम कल्प माजूम
+                </p>
+            </div>
+        </section>
+
+        <!-- Orange Heading -->
+        <section style="padding: 10px 15px; text-align: center; background-color: #ffffff;">
+            <h2 style="color: #e68a00; font-size: 21px; font-weight: 800; line-height: 1.4; margin: 0;">
+                मर्दानगी वापस लाकर उसे बढ़ाया कैसे सकते हैं?
+            </h2>
+        </section>
+
+        <!-- Medical Advice Double Border Box -->
+        <section style="padding: 5px 12px 25px 12px; background-color: #ffffff;">
+            <div style="border: 4px double #000000; padding: 18px 16px; text-align: center; background-color: #ffffff;">
+                <p style="color: #111111; font-size: 15px; font-weight: 600; line-height: 1.55; margin-bottom: 15px;">
+                    आम तौर पर सेक्स में कई बार असफल रहने पर कई लोग वायग्रा या इसी तरह की अप्राकृतिक दवाओं का उपयोग शुरू
+                    कर देते हैं। यह सही नहीं है! इन दवाओं से समस्या दूर नहीं होती, ये सिर्फ कुछ समय के लिए ठीक से
+                    इरेक्शन दे पाती हैं। जल्दी ही इनकी आदत पड़ जाती है और पुरुषों का आत्म-विश्वास खत्म होने लगता है,
+                    क्योंकि इन “जादुई” दवाओं के बिना सेक्स करना लगभग असंभव हो जाता है।
+                </p>
+
+                <h4 style="color: #000000; font-size: 16px; font-weight: 800; line-height: 1.45; margin-bottom: 10px;">
+                    क्या जल्दी से अपनी मर्दानगी वापस लाना संभव है, वह भी सुरक्षित तरीके से और डॉक्टर के पास जाए बिना?
+                </h4>
+
+                <p style="color: #111111; font-size: 15px; font-weight: 600; line-height: 1.55; margin: 0;">
+                    आज इंटरनेट में कई तरह की जैल और गोलियां आसानी से उपलब्ध हैं, लेकिन क्या ये विज्ञापन में बताए जितनी
+                    असरदार हैं? मेडिकल रिसर्च और प्रैक्टिस के आधार पर अधिकतर एंड्रोलॉजिस्ट . <strong>स्वर्णिम कल्प माजूम</strong> की ही सलाह देते हैं।
+                </p>
+            </div>
+        </section>
+
+        <!-- Double Border Image Section (13.webp) -->
+        <section class="banner-section" style="padding: 5px 12px 15px 12px; background-color: #ffffff;">
+            <img src="13.webp" alt="Medical Report" class="main-banner-img" style="border: 4px double #000000;">
+        </section>
+
+        <!-- Box 1: Patient Ratan Kumar Proof -->
+        <section style="padding: 5px 12px 10px 12px; background-color: #ffffff;">
+            <div style="border: 4px double #000000; padding: 18px 14px; text-align: center; background-color: #ffffff;">
+                <h3 style="color: #000000; font-size: 17px; font-weight: 800; margin-bottom: 6px;">
+                    Patient: Ratan Kumar
+                </h3>
+                <p style="color: #000000; font-size: 15.5px; font-weight: 800; line-height: 1.4; margin: 0;">
+                    Clinically proven: 334% penis enlargement in 5 weeks of taking स्वर्णिम कल्प माजूम
+                </p>
+            </div>
+        </section>
+
+        <!-- Box 2: Bullet Benefits List -->
+        <section style="padding: 5px 12px 10px 12px; background-color: #ffffff;">
+            <div style="border: 4px double #000000; padding: 18px 16px; background-color: #ffffff;">
+                <ul
+                    style="list-style-type: disc; padding-left: 20px; color: #000000; font-size: 15px; font-weight: 600; line-height: 1.6; text-align: left;">
+                    <li style="margin-bottom: 8px;">इसमें ऐसे प्राकृतिक घटक हैं इनसे कोई एलर्जी नहीं होती और न ही इनके
+                        कोई साइड-इफेक्ट होते हैं।</li>
+                    <li style="margin-bottom: 8px;">इनसे खड़ापन बहुत बेहतर हो जाता है, नामर्दी जड़ से चली जाती है और
+                        स्वास्थ्य अच्छा होता है।</li>
+                    <li style="margin-bottom: 8px;">इससे बिना दर्द या ऑपरेशन के लिंग बड़ा हो जाता है।</li>
+                    <li style="margin-bottom: 8px;">इससे कामेच्छा बेहतर हो जाती है और सेक्स के समय बहुत ही बढ़िया अनुभव
+                        होता है।</li>
+                    <li>इससे सेक्स औसतन 5 गुना ज़्यादा चलता है।</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Box 3: Doctor Testimonial -->
+        <section style="padding: 5px 12px 10px 12px; background-color: #ffffff;">
+            <div style="border: 4px double #000000; padding: 16px 14px; text-align: center; background-color: #ffffff;">
+                <p style="color: #000000; font-size: 15px; font-weight: 600; line-height: 1.55; margin: 0;">
+                    हरमीत सिंह, मूत्र रोग विशेषज्ञ “आज मार्केट में कई तरह के जैल और टैबलेट उपलब्ध हैं लेकिन अभी स्वर्णिम कल्प माजूम ही सबसे असरदार नुस्खा है। हमें रोज अपने मरीजों से धन्यवाद के कई पत्र आते हैं। आपको अंदाज़
+                    नहीं है कि स्वर्णिम कल्प माजूम के उपयोग के बाद जोड़े कितने सुखी हो जाते हैं।“
+                </p>
+            </div>
+        </section>
+
+        <!-- Box 4: Size Importance Quote -->
+        <section style="padding: 5px 12px 15px 12px; background-color: #ffffff;">
+            <div style="border: 4px double #000000; padding: 16px 14px; text-align: center; background-color: #ffffff;">
+                <p style="color: #000000; font-size: 15px; font-weight: 600; line-height: 1.55; margin: 0;">
+                    लिंग का साइज़ ही वह आधार है जिस पर मर्द की पर्सनलिटी और व्यवहार निर्भर होता है। जब आप बिस्तर में
+                    किसी नंगी औरत के साथ लेते हों तो केवल आपके लिंग का ही महत्व होता है। वह आपसे पूरी संतुष्टि की उम्मीद
+                    करती है और आप उसे यह दे पाएंगे कि नहीं यह सीधे-सीधे आपके साइज़ पर निर्भर करता है।
+                </p>
+            </div>
+        </section>
+
+        <!-- Double Border Image Section (14.webp) -->
+        <section class="banner-section" style="padding: 5px 12px 15px 12px; background-color: #ffffff;">
+            <img src="14.webp" alt="Transformation Result" class="main-banner-img" style="border: 4px double #000000;">
+        </section>
+
+        <!-- Box 1: Patient Kundan Proof -->
+        <section style="padding: 5px 12px 10px 12px; background-color: #ffffff;">
+            <div style="border: 4px double #000000; padding: 18px 14px; text-align: center; background-color: #ffffff;">
+                <h3 style="color: #000000; font-size: 17px; font-weight: 800; margin-bottom: 6px;">
+                    Patient: Kundan
+                </h3>
+                <p style="color: #000000; font-size: 15.5px; font-weight: 800; line-height: 1.4; margin: 0;">
+                    Clinically proven: 195% penis enlargement in 4 weeks of taking स्वर्णिम कल्प माजूम
+                </p>
+            </div>
+        </section>
+
+        <!-- Box 2: Cavernous Process Mechanism Text -->
+        <section style="padding: 5px 12px 10px 12px; background-color: #ffffff;">
+            <div style="border: 4px double #000000; padding: 18px 16px; text-align: center; background-color: #ffffff;">
+                <p style="color: #000000; font-size: 15px; font-weight: 600; line-height: 1.55; margin: 0;">
+                    पुरुष शरीर में कैवर्नस प्रकोष्ठों की बढ़त 25 साल की उम्र तक पूरी हो जाती है। जब स्वर्णिम कल्प माजूम
+                    उपयोग किया जाता है तो यह प्रक्रिया फिर से चालू हो जाती है और रक्त धमनियाँ चौड़ी होने लगती हैं।
+                    कैवर्नस प्रकोष्ठों में रक्त भरने लगता है और लिंग ज़्यादा बड़ा होने लगता है। स्वर्णिम कल्प माजूम के
+                    निर्देशों के अनुसार उपयोग से मिलने वाले नतीजे स्थायी रहते हैं। इसका असर निजी गुण-धर्मों पर निर्भर
+                    करता है लेकिन पहले नतीजे एक हफ्ते में ही नज़र आने लगते हैं।
+                </p>
+            </div>
+        </section>
+
+        <!-- Orange Heading 1 -->
+        <section style="padding: 10px 15px; text-align: center; background-color: #ffffff;">
+            <h2 style="color: #e68a00; font-size: 20px; font-weight: 800; line-height: 1.4; margin: 0;">
+                स्वास्थ्य को नुक्सान पहुंचाए बिना सख्त खड़ापन। सच्चाई या मिथक?
+            </h2>
+        </section>
+
+        <!-- Box 3: Viagra Comparison Text -->
+        <section style="padding: 5px 12px 10px 12px; background-color: #ffffff;">
+            <div style="border: 4px double #000000; padding: 18px 16px; text-align: center; background-color: #ffffff;">
+                <p style="color: #000000; font-size: 15px; font-weight: 600; line-height: 1.55; margin: 0;">
+                    वायाग्रा जैसी सभी आर्टिफ़िशियल दवाएँ बस लिंग में रक्त “पंप” कर देती है जिससे हृदय पर बहुत लोड पड़ता
+                    है। वहीं स्वर्णिम कल्प माजूम पुरुष सेक्स हॉरमोन बढ़ाना उत्प्रेरित करता है और लिंग में रक्त प्रवाह भी
+                    बढ़ाती है। एक मर्द को नियमित, सख्त और स्थायी खड़ापन पाने के लिए यही सबसे बड़ी चीज होती है और इसी से
+                    सबसे लंबे चलने वाले संभोग मिलते हैं। मर्द के शरीर में सेक्स हॉरमोन ज़्यादा बनने से आपकी क्षमता बढ़
+                    जाती है और थकान नहीं होती। इससे जवानी का एहसास आ जाता है! 60 साल की उम्र में भी मर्दानगी वापस लाना
+                    संभव है स्वर्णिम कल्प माजूम से आप कई सेक्स कई घंटों तक चला सकते हैं!
+                </p>
+            </div>
+        </section>
+
+        <!-- Box 4: Sexual Satisfaction Importance -->
+        <section style="padding: 5px 12px 10px 12px; background-color: #ffffff;">
+            <div style="border: 4px double #000000; padding: 18px 16px; text-align: center; background-color: #ffffff;">
+                <p style="color: #000000; font-size: 15px; font-weight: 600; line-height: 1.55; margin: 0;">
+                    मर्दानगी की समस्या होने ही न दें। याद रखे कि सेक्स और बिस्तर में संतुष्टि एक औरत के लिए बहुत अहम
+                    चीजें होती हैं, खासकर जवान औरतों के लिए। यदि आप नियमित रूप से अच्छा सेक्स नहीं कर पाते तो अंत में
+                    आपके पूरे जीवन पर इसका नकारात्मक असर पड़ने लगेगा।
+                </p>
+            </div>
+        </section>
+
+        <!-- Orange Heading 2 -->
+        <section style="padding: 12px 15px 15px 15px; text-align: center; background-color: #ffffff;">
+            <h2 style="color: #e68a00; font-size: 21px; font-weight: 800; line-height: 1.4; margin: 0;">
+                अपने लिंग पर अभी तुरंत गर्व करना शुरू करें।
+            </h2>
+        </section>
+
+        <!-- Double Border Image Section (grow.webp) -->
+        <section class="banner-section" style="padding: 5px 12px 15px 12px; background-color: #ffffff;">
+            <img src="grow.webp" alt="Growth Demonstration" class="main-banner-img" style="border: 4px double #000000;">
+        </section>
+
+        <!-- Box 1: Patient Shibbu Ali Proof -->
+        <section style="padding: 5px 12px 10px 12px; background-color: #ffffff;">
+            <div style="border: 4px double #000000; padding: 18px 14px; text-align: center; background-color: #ffffff;">
+                <h3 style="color: #000000; font-size: 17px; font-weight: 800; margin-bottom: 6px;">
+                    Patient: Shibbu Ali
+                </h3>
+                <p style="color: #000000; font-size: 15.5px; font-weight: 800; line-height: 1.4; margin: 0;">
+                    Clinically proven: 341% enhancement in 3 weeks of taking स्वर्णिम कल्प माजूम
+                </p>
+            </div>
+        </section>
+
+        <!-- Box 2: Patient Testimonial Review -->
+        <section style="padding: 5px 12px 10px 12px; background-color: #ffffff;">
+            <div style="border: 4px double #000000; padding: 18px 16px; text-align: center; background-color: #ffffff;">
+                <p style="color: #000000; font-size: 15px; font-weight: 600; line-height: 1.55; margin: 0;">
+                    मैं भी कई सालों से अपनी कमजोरी और कम स्टैमिना को लेकर परेशान था। स्वर्णिम कल्प माजूम के उपयोग के बाद
+                    मुझे अद्भुत परिणाम मिले हैं। मेरी शारीरिक ऊर्जा, टाइमिंग और आत्मविश्वास में जबर्दस्त सुधार आया है।
+                    अब वैवाहिक जीवन में नई खुशी और संतुष्टि का अनुभव हो रहा है।
+                </p>
+            </div>
+        </section>
+
+        <!-- Box 3: Orange Banner Title with Double Border -->
+        <section style="padding: 5px 12px 10px 12px; background-color: #ffffff;">
+            <div style="border: 4px double #000000; padding: 14px 12px; text-align: center; background-color: #ffffff;">
+                <h3 style="color: #e68a00; font-size: 18px; font-weight: 800; line-height: 1.4; margin: 0;">
+                    स्वर्णिम कल्प माजूम को तीन शब्दों में बयां किया जा सकता है – संतुष्टि, स्थिरता और कार्यक्षमता।
+                </h3>
+            </div>
+        </section>
+
+        <!-- Box 4: Official Supplier Advisory -->
+        <section style="padding: 5px 12px 15px 12px; background-color: #ffffff;">
+            <div style="border: 4px double #000000; padding: 18px 16px; text-align: center; background-color: #ffffff;">
+                <p style="color: #000000; font-size: 15px; font-weight: 600; line-height: 1.55; margin: 0;">
+                    आप कुछ ही हफ्तों में अपनी सभी समस्याओं से पूरी तरह राहत पा सकते हैं। बाजार में उपलब्ध नकली उत्पादों
+                    से बचें और स्वर्णिम कल्प माजूम को केवल ऑफिशियल सप्लायर से ही 50% छूट पर ऑर्डर करें। एक नई ज़िंदगी की
+                    ओर पहला कदम बढ़ाएँ और अपने जीवनसाथी को पूरी संतुष्टि दें।
+                </p>
+            </div>
+        </section>
+
+        <!-- Customer Reviews Section -->
+        <section class="reviews-container">
+            <!-- Review 1: Ankita -->
+            <div class="review-card-box">
+                <div class="review-img-frame">
+                    <img src="REV1.webp" alt="Ankita">
+                </div>
+                <div class="review-content">
+                    <h4 class="review-user-name">Ankita (From Haryana)</h4>
+                    <p class="review-user-text">
+                        यह वास्तव में प्रभावी उत्पाद है। मैंने अपने जीवन में कई दवाओं की कोशिश की है, लेकिन वियाग्रा ने
+                        भी स्वर्णिम कल्प माजूम जैसा प्रभाव नहीं दिया! मुझे अपने जीवन में ऐसा इरेक्शन कभी नहीं हुआ
+                    </p>
+                </div>
+            </div>
+
+            <!-- Review 2: Ravi -->
+            <div class="review-card-box">
+                <div class="review-img-frame">
+                    <img src="REV2.webp" alt="Ravi">
+                </div>
+                <div class="review-content">
+                    <h4 class="review-user-name">Ravi (From Jodhpur)</h4>
+                    <p class="review-user-text">
+                        मैं सच में हैरान रह गई कि मेरे पति की परफॉर्मेंस कितनी बेहतर हो गई है. बाद में मुझे उनके बेडसाइड
+                        में स्वर्णिम कल्प माजूम मिला, शायद इसी ने इतना फर्क बनाया है. Thank You स्वर्णिम कल्प माजूम.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Animation / GIF Section (gif 1.gif) -->
+        <section class="banner-section" style="padding: 10px 12px 15px 12px; background-color: #ffffff;">
+            <img src="gif 1.gif" alt="स्वर्णिम कल्प माजूम Demonstration" class="main-banner-img">
+        </section>
+
+        <!-- Customer Reviews Section 2 -->
+        <section class="reviews-container">
+            <!-- Review 3: Kavita -->
+            <div class="review-card-box">
+                <div class="review-img-frame">
+                    <img src="REV3.webp" alt="Kavita">
+                </div>
+                <div class="review-content">
+                    <h4 class="review-user-name">कविता (From Delhi)</h4>
+                    <p class="review-user-text">
+                        स्वर्णिम कल्प माजूम के नियमित उपयोग से मेरे पार्टनर की स्टैमिना और टाइमिंग में बहुत शानदार बदलाव आया है।
+                        अब हमारी मैरिड लाइफ में पूरा संतोष और खुशहाली है। यह सचमुच एक असरदार आयुर्वेदिक उत्पाद है!
+                    </p>
+                </div>
+            </div>
+
+            <!-- Review 4: Jeetu -->
+            <div class="review-card-box">
+                <div class="review-img-frame">
+                    <img src="REV4.webp" alt="Jeetu">
+                </div>
+                <div class="review-content">
+                    <h4 class="review-user-name">जीतू (From Jodhpur)</h4>
+                    <p class="review-user-text">
+                        शादी के बाद मेरी परफॉर्मेंस और कॉन्फिडेंस में बहुत जबरदस्त सुधार हुआ है। स्वर्णिम कल्प माजूम ने मेरे
+                        रिश्ते को एक नया जीवन और अद्भुत ऊर्जा दी है। Thank You स्वर्णिम कल्प माजूम!
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Animation / GIF Section 2 (gif 2.gif) -->
+        <section class="banner-section" style="padding: 10px 12px 15px 12px; background-color: #ffffff;">
+            <img src="gif 2.gif" alt="स्वर्णिम कल्प माजूम Live Result" class="main-banner-img">
+        </section>
+
+        <!-- Customer Reviews Section 3 -->
+        <section class="reviews-container">
+            <!-- Review 5: Amit -->
+            <div class="review-card-box">
+                <div class="review-img-frame">
+                    <img src="REV5.webp" alt="Amit">
+                </div>
+                <div class="review-content">
+                    <h4 class="review-user-name">Amit (From Patna)</h4>
+                    <p class="review-user-text">
+                        स्वर्णिम कल्प माजूम का परिणाम वाकई बहुत कमाल का है। पहले मुझे हमेशा कमजोरी और स्टैमिना की कमी
+                        महसूस होती थी, लेकिन इसके इस्तेमाल के बाद मेरी ऊर्जा और परफॉर्मेंस कई गुना बढ़ गई है।
+                    </p>
+                </div>
+            </div>
+
+            <!-- Review 6: Rajiv -->
+            <div class="review-card-box">
+                <div class="review-img-frame">
+                    <img src="REV6.webp" alt="Rajiv">
+                </div>
+                <div class="review-content">
+                    <h4 class="review-user-name">Rajiv (From Jodhpur)</h4>
+                    <p class="review-user-text">
+                        मेरे वैवाहिक जीवन में स्वर्णिम कल्प माजूम ने एक नया आत्मविश्वास भर दिया है। मेरी टाइमिंग, स्टैमिना और
+                        जोश पहले से कहीं बेहतर हो गया है। 100% असरदार और सुरक्षित सप्लीमेंट है!
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Product Image Section -->
+        <section class="banner-section" style="padding-top: 15px; background-color: #ffffff;">
+            <img src="product 1.png" alt="स्वर्णिम कल्प माजूम Product" class="main-banner-img"
+                style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.06);">
+        </section>
+
+        <!-- Final Offer & Pricing Section -->
+        <section class="offer-section" style="padding-bottom: 30px;">
+            <div class="offer-card">
+                <!-- Top Red Header Pill -->
+                <div class="special-deal-pill">
+                    🔥 सीमित समय का ऑफर (SPECIAL DEAL)
+                </div>
+
+                <!-- 3 Chips -->
+                <div class="benefit-chips">
+                    <span class="benefit-chip">⚡ SIZE</span>
+                    <span class="benefit-chip">💪 STAMINA</span>
+                    <span class="benefit-chip">⏱️ TIMING</span>
+                </div>
+
+                <!-- Middle Dashed Box -->
+                <div class="dashed-price-box">
+                    <div class="price-badge-left">
+                        <img src="offer.webp" alt="50% OFF Badge">
+                    </div>
+                    <div class="price-info-right">
+                        <div class="mrp-line">M.R.P.: <del>₹2,998/-</del></div>
+                        <div class="deal-line">डील कीमत: <span class="deal-amount">₹1,499/-</span></div>
+                        <div class="save-tag-pill">बचत: ₹1,499 (50% छूट)</div>
+                    </div>
+                </div>
+
+                <!-- Dual Trust Cards -->
+                <div class="dual-trust-cards">
+                    <div class="trust-mini-card">
+                        <span class="trust-mini-icon">🚚</span>
+                        <div class="trust-mini-content">
+                            <h5 class="trust-mini-title">मुफ़्त शिपिंग</h5>
+                            <span class="trust-mini-sub">Free Express Delivery</span>
+                        </div>
+                    </div>
+                    <div class="trust-mini-card">
+                        <span class="trust-mini-icon">💵</span>
+                        <div class="trust-mini-content">
+                            <h5 class="trust-mini-title">कैश ऑन डिलीवरी</h5>
+                            <span class="trust-mini-sub">Cash on Delivery (COD)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order Now Button -->
+                <a href="#order-form" class="order-now-btn">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z" />
+                    </svg>
+                    <span>ORDER NOW ₹1499/-</span>
+                </a>
+
+                <!-- Lock Footnote -->
+                <span class="order-secure-footnote">🔒 100% गोपनीय व सुरक्षित पार्सल | पहले कोई पेमेंट नहीं</span>
+            </div>
+        </section>
+    </div>
+
+    <!-- Sticky Bottom Offer Bar -->
+    <div class="sticky-footer-bar">
+        <div class="sticky-footer-left">
+            <h3 class="sticky-footer-title">Limited Time Offer</h3>
+            <div class="sticky-footer-timer" id="stickyTimer">14 : 59</div>
+            <p class="sticky-footer-sub">ऑफर सीमित समय तक</p>
+        </div>
+        <div class="sticky-footer-right">
+            <a href="#order-form" class="sticky-footer-btn">अभी आर्डर करे</a>
+        </div>
+    </div>
+
+    <script>
+        // Sticky Footer Countdown Timer
+        (function () {
+            let totalSeconds = 15 * 60;
+             timerEl = document.getElementById('stickyTimer');
+            if (!timerEl) return;
+
+            setInterval(() => {
+                if (totalSeconds <= 0) {
+                    totalSeconds = 15 * 60;
+                }
+                 m = Math.floor(totalSeconds / 60);
+                 s = totalSeconds % 60;
+                timerEl.textContent = `${String(m).padStart(2, '0')} : ${String(s).padStart(2, '0')}`;
+                totalSeconds--;
+            }, 1000);
+        })();
+
+       // Google Apps Script Web App URL for Sheet:
+        // https://docs.google.com/spreadsheets/d/1YT1x3m86lCVzQB5Sz62rbT3wVjhDqtWZ8oVFT-d4W7o/edit?usp=sharing
+        const GOOGLE_SHEET_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbzEXTHWwx04ZmhcsTtq7nx3Tc-JgqYsPpidPjmQCM3cOBSY4ou8PI1Kjh7mf8f7N1Si/exec";
+        
+        // 24-Hour Mobile Number Lock Duration (24 hours in milliseconds)
+        const SUBMIT_LOCK_DURATION = 24 * 60 * 60 * 1000;
+
+        /**
+         * Sanitize and normalize entered phone number:
+         * Strips spaces, dashes, brackets, parentheses, dots, plus signs,
+         * and any +91 or 91 country code to get the pure 10-digit number.
+         */
+        function normalizePhoneNumber(input) {
+            if (!input) return "";
+            let str = String(input).trim();
+            // Remove spaces, dashes, brackets, parentheses, dots, plus signs
+            str = str.replace(/[\s\-\(\)\[\]\.\+]/g, '');
+            // Keep digits only
+            str = str.replace(/\D/g, '');
+            // Strip leading 91 or 0 if prepended before the 10-digit number
+            if (str.length === 12 && str.startsWith('91')) {
+                str = str.slice(2);
+            } else if (str.length === 11 && str.startsWith('0')) {
+                str = str.slice(1);
+            } else if (str.length > 10 && str.startsWith('91')) {
+                str = str.slice(2);
+            }
+            // If still more than 10 digits, take the last 10 digits
+            if (str.length > 10) {
+                str = str.slice(-10);
+            }
+            return str;
+        }
+
+        /**
+         * Check if this 10-digit number was submitted within the last 24 hours.
+         * Verifies both the direct key `phone_submit_<phone>` and the JSON map.
+         */
+        function isPhoneLocked(phone) {
+            const cleanPhone = normalizePhoneNumber(phone);
+            if (!cleanPhone || cleanPhone.length !== 10) return false;
+
+            const now = Date.now();
+
+            // 1. Direct localStorage key check: phone_submit_<phone>
+            try {
+                const directVal = localStorage.getItem('phone_submit_' + cleanPhone);
+                if (directVal) {
+                    const directTime = parseInt(directVal, 10);
+                    if (!isNaN(directTime)) {
+                        const elapsed = now - directTime;
+                        if (elapsed < SUBMIT_LOCK_DURATION && elapsed > -300000) {
+                            return true;
+                        }
+                    }
+                }
+            } catch (err) {
+                console.error("Error reading direct localStorage key:", err);
+            }
+
+            // 2. JSON map check in localStorage (both phone_submissions_map and phone_submissions)
+            try {
+                const mapRaw = localStorage.getItem('phone_submissions_map') || localStorage.getItem('phone_submissions');
+                if (mapRaw) {
+                    const map = JSON.parse(mapRaw);
+                    if (map && map[cleanPhone]) {
+                        const mapTime = parseInt(map[cleanPhone], 10);
+                        if (!isNaN(mapTime)) {
+                            const elapsed = now - mapTime;
+                            if (elapsed < SUBMIT_LOCK_DURATION && elapsed > -300000) {
+                                return true;
+                            }
+                        }
+                    }
+                }
+            } catch (err) {
+                console.error("Error reading submissions map from localStorage:", err);
+            }
+
+            return false;
+        }
+
+        /**
+         * Lock that specific mobile number for 24 hours in browser localStorage
+         * (both as direct key `phone_submit_<phone>` and in a JSON map).
+         */
+        function lockPhoneNumber(phone) {
+            const cleanPhone = normalizePhoneNumber(phone);
+            if (!cleanPhone || cleanPhone.length !== 10) return;
+
+            const now = Date.now();
+
+            // 1. Save direct key: phone_submit_<phone>
+            try {
+                localStorage.setItem('phone_submit_' + cleanPhone, now.toString());
+            } catch (err) {
+                console.error("Error writing direct phone lock key to localStorage:", err);
+            }
+
+            // 2. Save in JSON map
+            try {
+                let map = {};
+                const mapRaw = localStorage.getItem('phone_submissions_map') || localStorage.getItem('phone_submissions');
+                if (mapRaw) {
+                    try {
+                        map = JSON.parse(mapRaw) || {};
+                    } catch (e) {
+                        map = {};
+                    }
+                }
+
+                // Clean up expired entries to keep localStorage tidy
+                for (const key in map) {
+                    if (now - map[key] > SUBMIT_LOCK_DURATION) {
+                        delete map[key];
+                    }
+                }
+
+                map[cleanPhone] = now;
+                const serialized = JSON.stringify(map);
+                localStorage.setItem('phone_submissions_map', serialized);
+                localStorage.setItem('phone_submissions', serialized);
+            } catch (err) {
+                console.error("Error writing phone submissions map to localStorage:", err);
+            }
+        }
+
+        /**
+         * Trigger duplicate phone error UI:
+         * - Show visible red warning box below the mobile field
+         * - Highlight the phone input border in red (#dc2626)
+         * - Show an alert popup
+         * - Focus the mobile input
+         */
+        function showPhoneDuplicateError() {
+            const phoneInput = document.getElementById('phoneInput');
+            const phoneGroup = document.getElementById('phonePrefixGroup') || (phoneInput ? phoneInput.closest('.phone-prefix-group') : null);
+            const warningBox = document.getElementById('phoneDuplicateAlert');
+
+            // 1. Show visible red warning box below the mobile field
+            if (warningBox) {
+                warningBox.textContent = "⚠️ This Mobile Number has already submitted a request recently. Please try again later 24 hrs.";
+                warningBox.style.display = 'block';
+            }
+
+            // 2. Highlight phone input border in red (#dc2626)
+            if (phoneInput) {
+                phoneInput.classList.add('has-error');
+                phoneInput.style.borderColor = '#dc2626';
+            }
+            if (phoneGroup) {
+                phoneGroup.classList.add('has-error');
+                phoneGroup.style.borderColor = '#dc2626';
+            }
+
+            // 3. Show alert popup
+            alert("⚠️ This Mobile Number has already submitted a request recently. Please try again later 24 hrs.");
+
+            // 4. Focus the mobile input
+            if (phoneInput) {
+                phoneInput.focus();
+                try {
+                    phoneInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                } catch (e) { }
+            }
+        }
+
+        /**
+         * Clear duplicate phone warning box and red border highlights
+         */
+        function clearPhoneDuplicateError() {
+            const phoneInput = document.getElementById('phoneInput');
+            const phoneGroup = document.getElementById('phonePrefixGroup') || (phoneInput ? phoneInput.closest('.phone-prefix-group') : null);
+            const warningBox = document.getElementById('phoneDuplicateAlert');
+
+            if (warningBox) {
+                warningBox.style.display = 'none';
+            }
+            if (phoneInput) {
+                phoneInput.classList.remove('has-error');
+                phoneInput.style.borderColor = '';
+            }
+            if (phoneGroup) {
+                phoneGroup.classList.remove('has-error');
+                phoneGroup.style.borderColor = '';
+            }
+        }
+
+        /**
+         * Input event handler on phone field:
+         * Clears duplicate error and normalizes input as user types or pastes
+         */
+        function handlePhoneInput(input) {
+            clearPhoneDuplicateError();
+            const normalized = normalizePhoneNumber(input.value);
+            if (normalized.length <= 10) {
+                input.value = normalized;
+            } else {
+                input.value = normalized.slice(0, 10);
+            }
+        }
+
+        function handleFormSubmit(e) {
+            e.preventDefault();
+
+            const form = document.getElementById('leadForm');
+            const submitBtn = form.querySelector('.form-submit-btn');
+
+            const name = document.getElementById('nameInput').value.trim();
+            const age = parseInt(document.getElementById('ageInput').value, 10);
+            const weight = parseInt(document.getElementById('weightInput').value, 10);
+            const rawPhone = document.getElementById('phoneInput').value.trim();
+            const address = document.getElementById('addressInput').value.trim();
+            const zip = document.getElementById('zipInput').value.trim();
+
+            if (!name || name.length < 2) {
+                alert('कृपया अपना पूरा नाम सही से दर्ज करें।');
+                document.getElementById('nameInput').focus();
+                return;
+            }
+
+            if (isNaN(age) || age < 18 || age > 85) {
+                alert('कृपया वैध उम्र दर्ज करें (18 से 85 वर्ष के बीच)।');
+                document.getElementById('ageInput').focus();
+                return;
+            }
+
+            if (isNaN(weight) || weight < 35 || weight > 150) {
+                alert('कृपया वैध वजन दर्ज करें (35 से 150 kg के बीच)।');
+                document.getElementById('weightInput').focus();
+                return;
+            }
+
+                // 1. Sanitize and normalize entered phone number to pure 10-digit number
+                const normalizedPhone = normalizePhoneNumber(rawPhone);
+
+                if (!/^[6-9]\d{9}$/.test(normalizedPhone)) {
+                    alert('कृपया वैध 10 अंकों का भारतीय मोबाइल नंबर दर्ज करें।');
+                    document.getElementById('phoneInput').focus();
+                    return;
+                }
+
+                // 2. Duplicate Check: Check if this 10-digit number was submitted within the last 24 hours
+                if (isPhoneLocked(normalizedPhone)) {
+                    // Prevent submission immediately (do NOT call the Webhook/API)
+                    showPhoneDuplicateError();
+                    return;
+                }
+
+                if (!address || address.length < 5) {
+                    alert('कृपया अपना पूरा पता दर्ज करें।');
+                    document.getElementById('addressInput').focus();
+                    return;
+                }
+
+                if (!/^[1-9]\d{5}$/.test(zip)) {
+                    alert('कृपया वैध 6 अंकों का पिन कोड दर्ज करें।');
+                    document.getElementById('zipInput').focus();
+                    return;
+                }
+
+                // Double check lock before sending data
+                if (isPhoneLocked(normalizedPhone)) {
+                    showPhoneDuplicateError();
+                    return;
+                }
+
+                // 3. Lock that specific mobile number for 24 hours
+                lockPhoneNumber(normalizedPhone);
+
+                const phone = '+91 ' + normalizedPhone;
+
+                // Generate Indian Standard Time format (DD-MM-YYYY hh:mm AM/PM - seconds removed)
+                const now = new Date();
+                const d = String(now.getDate()).padStart(2, '0');
+                const m = String(now.getMonth() + 1).padStart(2, '0');
+                const y = now.getFullYear();
+                let hours = now.getHours();
+                const mins = String(now.getMinutes()).padStart(2, '0');
+                const ampm = hours >= 12 ? 'PM' : 'AM';
+                hours = hours % 12;
+                hours = hours ? hours : 12;
+                const h = String(hours).padStart(2, '0');
+                const formattedDate = `${d}-${m}-${y} ${h}:${mins} ${ampm}`;
+
+                // Disable submit button for instant feedback
+                if (submitBtn) {
+                    submitBtn.disabled = true;
+                    submitBtn.innerText = "Order Placed! Redirecting...";
+                    submitBtn.style.opacity = "0.8";
+                    submitBtn.style.cursor = "wait";
+                }
+
+                const formData = new FormData(form);
+                formData.set('name', name);
+                formData.set('fullName', name);
+                formData.set('FULL NAME', name);
+                formData.set('age', age);
+                formData.set('AGE', age);
+                formData.set('weight', weight);
+                formData.set('WEIGHT', weight);
+                formData.set('phone', phone);
+                formData.set('PHONE NUMBER', phone);
+                formData.set('address', address);
+                formData.set('ADDRESS', address);
+                formData.set('pincode', zip);
+                formData.set('PINCODE', zip);
+                formData.set('date', formattedDate);
+                formData.set('dateTime', formattedDate);
+                formData.set('DATE & TIME', formattedDate);
+                formData.append('product', 'स्वर्णिम कल्प माजूम');
+                formData.append('price', '₹1,499');
+
+                // Store in sessionStorage for thanks page
+                sessionStorage.setItem('order_name', name);
+                sessionStorage.setItem('order_age', age);
+                sessionStorage.setItem('order_weight', weight);
+                sessionStorage.setItem('order_phone', phone);
+                sessionStorage.setItem('order_address', address);
+                sessionStorage.setItem('order_zip', zip);
+
+                // Send lead data to Google Sheet (keepalive guarantees delivery even on instant navigation)
+                if (GOOGLE_SHEET_WEBAPP_URL && GOOGLE_SHEET_WEBAPP_URL !== "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL") {
+                    try {
+                        fetch(GOOGLE_SHEET_WEBAPP_URL, {
+                            method: 'POST',
+                            body: formData,
+                            mode: 'no-cors',
+                            keepalive: true
+                        });
+                    } catch (err) {
+                        console.error("Sheet submit error:", err);
+                    }
+                }
+
+                // Instant redirect to thanks.html without delay
+                window.location.href = 'thanks.html';
+            }
+    </script>
+</body>
+
+</html>
